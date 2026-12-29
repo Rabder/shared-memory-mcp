@@ -1,0 +1,1 @@
+alter table entries add completes integer[] not null default '{}'; 
